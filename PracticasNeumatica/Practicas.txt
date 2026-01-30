@@ -1,0 +1,111 @@
+Ejercicios Neumática
+Método libre si no indica lo contrario
+
+1. A+ T=Nseg A- //////REALIZADA
+	**Archivo 5**
+
+2. R+ P=Nbar R-
+	**Archivo 11**
+
+3. A- B+ B- A+ //////REALIZADA
+	**Archivo 10**
+
+4. A+ B- T=Nseg B+ A- //////REALIZADA
+	**Archivo 12**
+
+5. A+ P=Nbar R+ T=Nseg (R- A-)
+	**Archivo 2**
+
+6. A+ B+ CONT=Nciclos B- A- //////REALIZADA
+	**Archivo 3**
+
+7. A- R+ CONT=Nciclos R-A+ ******PENDIENTE
+	**Archivo 4**
+
+8. (A+ B+) CONT=Nciclos (A- B-) ******PENDIENTE
+	**Archivo 13**
+
+9. A+ B+ B- A- //////REALIZADA
+	**Archivo 6**
+
+10. A- B+ (B- A+) //////REALIZADA
+
+11. A+ A- B- B+ ******PENDIENTE
+	**Archivo 17**
+
+12. A+ R+ T=Nseg R- A-
+
+13. A+ B+ V+ P=Nbar B- (V- T=Nseg) A-
+	**Archivo 7**
+
+14. A+ P=Nbar B+ T=Nseg B- A-
+
+15. A+ R+ P=Nbar (A- R-)
+
+16. A+50% B+ B- A+100% B+ B- A-
+	**Archivos 8.1 / 8.2 / 8.3
+	Múltiples soluciones **Pendiente**
+
+17. A+ B- A- B+ ******PENDIENTE
+	**Archivo 14**
+	Mando bimanual de seguridad
+	
+18. A+50% B+ CONT=Nciclos B- A+100% B+ CONT=Nciclos B- A-
+	**Archivo 9**
+	
+19. B+ A+50% C.V.(100% - 10%) A+100% A- B- ******PENDIENTE
+	**Archivo 15**
+
+20. B- A+ T=Nseg B+ A-
+	Temporizador a la desconexión con rodillo abatible
+	
+21. A+50% A- A+100% A- ******PENDIENTE
+	**Archivo 16**
+	Método de cascada
+	
+22. A+ B+ R+ A- B- R-
+	Método de cascada
+	
+23. A+ P=Nbar V+ P=Nbar R+ T=Nseg R- (A- V-)
+	Método de cascada
+	
+24. A+ B+ CONT=Nciclos B- A-
+	Método de cascada
+	
+25. A+50% C.V.(100% - 10%) A+100% R+ CONT=Nciclos (R- A-)
+	Método de cascada
+	
+26. A+ P=Nbar B+ B- R+ B+ B- (A- R-)
+	Método de cascada
+	
+27. A+ A- B+ B-
+	Método: 
+		Paso a paso mínimo **Archivo 18**    //////REALIZADA
+		Paso a paso máximo **Archivo 19**    //////REALIZADA
+		Método grupos secuenciales
+
+28. A+ P=Nbar B+ T=Nseg B- A-
+	Método: 
+		Paso a paso mínimo **Archivo 20**    //////REALIZADA
+		Paso a paso máximo **Archivo 21**    //////REALIZADA
+		Método grupos secuenciales
+
+29. A+B+CONT=NciclosB-A-
+	Método:
+		Paso a paso mínimo **Archivo 23**
+		
+30. A+ B+ / B- C+ / B+ / B- (A- C-)
+	Método:
+		Paso a paso mínimo **Archivo 24**
+		
+31. A+ R+ V+ P=Nbar R- (V- T=Nseg)
+	Método:
+		Paso a paso mínimo **Archivo 25**
+
+
+***************PROBLEMAS PRÁCTICOS***************
+1. Martes 22 de octubre
+	**Archivo 22**
+	
+2. Martes 29 de octubre
+	**Archivo 26**
